@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viva Serra - Turismo e Experiências</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO E MENU DE NAVEGAÇÃO -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand">
+        <i class="fa-solid fa-mountain-sun"></i>
+        <div>
+          <strong>Viva Serra</strong>
+          <span>Turismo e Experiências</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#inicio">Início</a>
+        <a href="#destinos">Destinos</a>
+        <a href="#pacotes">Pacotes</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+        <button class="btn-green" onclick="abrirModalReserva('Pacote Personalizado')">
+          <i class="fa-regular fa-calendar-check"></i> Reservar Agora
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- BANNER DE DESTAQUE -->
+  <section id="inicio" class="hero">
+    <img 
+      id="banner-img"
+      class="hero-bg-img" 
+      src="https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=1600" 
+      alt="Paisagem da Serra"
+    >
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Descubra as belezas<br>da nossa serra</h1>
+      <p>Natureza, aventura e experiências inesquecíveis aguardam por você!</p>
+      <div class="hero-actions">
+        <a href="#destinos" class="btn-green btn-lg">Conheça os Destinos <i class="fa-solid fa-arrow-right"></i></a>
+        <button type="button" class="btn-outline" onclick="abrirModalBanner()">
+          <i class="fa-regular fa-image"></i> Trocar Foto do Banner
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="features-bar">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <i class="fa-solid fa-leaf"></i>
+        <span>Contato com a Natureza</span>
+      </div>
+      <div class="feature-item">
+        <i class="fa-regular fa-compass"></i>
+        <span>Experiências Exclusivas</span>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>Viagens Seguras</span>
+      </div>
+      <div class="feature-item">
+        <i class="fa-regular fa-credit-card"></i>
+        <span>Pagamento Facilitado</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPAIS DESTINOS -->
+  <section id="destinos" class="section">
+    <div class="container">
+      <h2 class="section-title">Principais Destinos</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <img src="https://images.pexels.com/photos/2104152/pexels-photo-2104152.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cachoeira do Sentinela">
+          <div class="card-body">
+            <h3>Cachoeira do Sentinela</h3>
+            <p class="location"><i class="fa-solid fa-location-dot"></i> São Geraldo - MG</p>
+            <div class="card-footer-right">
+              <button class="btn-green btn-sm" onclick="verDetalhesDestino('Cachoeira do Sentinela', 'São Geraldo - MG', 'Queda d’água cristalina cercada por mata atlântica preservada, ideal para banho e trilhas leves.', 'https://images.pexels.com/photos/2104152/pexels-photo-2104152.jpeg?auto=compress&cs=tinysrgb&w=800')">Saiba Mais</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pico da Serra">
+          <div class="card-body">
+            <h3>Pico da Serra</h3>
+            <p class="location"><i class="fa-solid fa-location-dot"></i> Divino - MG</p>
+            <div class="card-footer-right">
+              <button class="btn-green btn-sm" onclick="verDetalhesDestino('Pico da Serra', 'Divino - MG', 'Mirante panorâmico a mais de 1.500m de altitude com vista privilegiada do nascer e pôr do sol.', 'https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=800')">Saiba Mais</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Centro Histórico">
+          <div class="card-body">
+            <h3>Centro Histórico</h3>
+            <p class="location"><i class="fa-solid fa-location-dot"></i> Muriaé - MG</p>
+            <div class="card-footer-right">
+              <button class="btn-green btn-sm" onclick="verDetalhesDestino('Centro Histórico', 'Muriaé - MG', 'Arquitetura histórica preservada, igrejas centenárias, praças arborizadas e gastronomia típica mineira.', 'https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg?auto=compress&cs=tinysrgb&w=800')">Saiba Mais</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACOTES DE VIAGEM -->
+  <section id="pacotes" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Pacotes de Viagem</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <img src="https://images.pexels.com/photos/358457/pexels-photo-358457.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Aventura nas Cachoeiras">
+          <div class="card-body">
+            <h3>Aventura nas Cachoeiras</h3>
+            <ul class="pkg-details">
+              <li><i class="fa-regular fa-clock"></i> 2 dias e 1 noite</li>
+              <li><i class="fa-solid fa-person-hiking"></i> Trilha + banho de cachoeira</li>
+            </ul>
+            <div class="pkg-price-row">
+              <div>
+                <small>A partir de</small>
+                <strong>R$ 399,00</strong>
+              </div>
+              <button class="btn-green btn-sm" onclick="abrirModalReserva('Aventura nas Cachoeiras - R$ 399,00')">Reservar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Serra e Gastronomia">
+          <div class="card-body">
+            <h3>Serra e Gastronomia</h3>
+            <ul class="pkg-details">
+              <li><i class="fa-regular fa-clock"></i> 3 dias e 2 noites</li>
+              <li><i class="fa-solid fa-utensils"></i> Passeios + experiências regionais</li>
+            </ul>
+            <div class="pkg-price-row">
+              <div>
+                <small>A partir de</small>
+                <strong>R$ 629,00</strong>
+              </div>
+              <button class="btn-green btn-sm" onclick="abrirModalReserva('Serra e Gastronomia - R$ 629,00')">Reservar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.pexels.com/photos/1365425/pexels-photo-1365425.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Trekking e Aventuras">
+          <div class="card-body">
+            <h3>Trekking e Aventuras</h3>
+            <ul class="pkg-details">
+              <li><i class="fa-regular fa-clock"></i> 2 dias e 1 noite</li>
+              <li><i class="fa-solid fa-mountain"></i> Trilha guiada + mirantes</li>
+            </ul>
+            <div class="pkg-price-row">
+              <div>
+                <small>A partir de</small>
+                <strong>R$ 449,00</strong>
+              </div>
+              <button class="btn-green btn-sm" onclick="abrirModalReserva('Trekking e Aventuras - R$ 449,00')">Reservar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE A EMPRESA -->
+  <section id="sobre" class="section">
+    <div class="container about-grid">
+      <div class="about-image-box">
+        <img src="https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Equipe e natureza na serra">
+      </div>
+      <div>
+        <h2 class="section-title">Sobre a Viva Serra</h2>
+        <p>Somos especialistas em ecoturismo e roteiros culturais na região da Serra Mineira. Conectamos viajantes a paisagens preservadas, gastronomia artesanal e guias locais credenciados com total segurança e conforto.</p>
+        <div class="about-stats">
+          <div class="stat-box"><strong>+1.500</strong><span>Viajantes atendidos</span></div>
+          <div class="stat-box"><strong>18</strong><span>Roteiros exclusivos</span></div>
+          <div class="stat-box"><strong>4.9 ★</strong><span>Avaliação média</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA, DEPOIMENTOS E CONTATO -->
+  <section id="galeria" class="section bg-light">
+    <div class="container bottom-grid">
+      <!-- Galeria de Fotos -->
+      <div>
+        <h3 class="sub-title">Galeria de Fotos</h3>
+        <div class="gallery-grid">
+          <img src="https://images.pexels.com/photos/2104152/pexels-photo-2104152.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Cachoeira da Serra" onclick="ampliarFoto(this.src, 'Cachoeira do Sentinela - São Geraldo')">
+          <img src="https://images.pexels.com/photos/2087391/pexels-photo-2087391.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Arquitetura Histórica" onclick="ampliarFoto(this.src, 'Centro Histórico - Muriaé')">
+          <img src="https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Montanhas ao amanhecer" onclick="ampliarFoto(this.src, 'Pico da Serra - Divino')">
+          <img src="https://images.pexels.com/photos/1365425/pexels-photo-1365425.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Trilha nas montanhas" onclick="ampliarFoto(this.src, 'Trilha Ecológica na Serra')">
+        </div>
+      </div>
+
+      <!-- Depoimentos de Clientes -->
+      <div id="depoimentos">
+        <h3 class="sub-title">O que dizem nossos viajantes</h3>
+        <div class="testimonial-card">
+          <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Juliana Mendes">
+          <div>
+            <p>"Uma experiência incrível! Paisagens maravilhosas e atendimento impecável."</p>
+            <div class="stars">★★★★★</div>
+            <strong>Juliana Mendes</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulário de Contato -->
+      <div id="contato">
+        <h3 class="sub-title">Fale Conosco</h3>
+        <form id="contact-form" class="contact-form">
+          <div class="form-row">
+            <input type="text" id="contato-nome" placeholder="Seu nome" required>
+            <input type="email" id="contato-email" placeholder="Seu e-mail" required>
+          </div>
+          <textarea id="contato-msg" rows="3" placeholder="Sua mensagem" required></textarea>
+          <button type="submit" class="btn-green btn-full">Enviar Mensagem <i class="fa-solid fa-arrow-right"></i></button>
+          <p id="contato-feedback" class="feedback-msg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Viva Serra - Turismo e Experiências. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL INTERATIVO -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <button class="modal-close" onclick="fecharModal()">&times;</button>
+      <img id="modal-img" class="modal-img hidden" src="" alt="Imagem ampliada">
+      <h3 id="modal-titulo">Título</h3>
+      <p id="modal-descricao"></p>
+
+      <!-- Formulário de Reserva -->
+      <form id="reserva-form" class="hidden mt-15">
+        <input type="text" placeholder="Seu nome completo" required>
+        <input type="date" required>
+        <input type="number" min="1" value="2" placeholder="Quantidade de pessoas" required>
+        <button type="submit" class="btn-green btn-full">Confirmar Pré-Reserva</button>
+      </form>
+
+      <!-- Seletor de Imagem do Banner -->
+      <div id="banner-selector" class="hidden mt-15">
+        <label class="file-label">
+          <i class="fa-solid fa-upload"></i> Escolher foto do seu computador
+          <input type="file" id="banner-file-input" accept="image/*">
+        </label>
+        <div class="preset-banners">
+          <button type="button" onclick="mudarBannerUrl('https://images.pexels.com/photos/1287145/pexels-photo-1287145.jpeg?auto=compress&cs=tinysrgb&w=1600')">Montanhas</button>
+          <button type="button" onclick="mudarBannerUrl('https://images.pexels.com/photos/2104152/pexels-photo-2104152.jpeg?auto=compress&cs=tinysrgb&w=1600')">Cachoeira</button>
+          <button type="button" onclick="mudarBannerUrl('https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=1600')">Vale Verde</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Salve sua imagem aqui (ex: banner.jpg) e altere src="img/banner.jpg" na tag <img id="banner-img"> do index.html.
